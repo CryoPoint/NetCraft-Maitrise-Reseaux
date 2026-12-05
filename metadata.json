@@ -1,0 +1,8 @@
+{
+  "name": "NetCraft Studio — Maîtrise Réseau Cisco & Automatisation",
+  "description": "Plateforme pédagogique interactive de simulation réseau Cisco IOS, services Linux, dépannage et automatisation Python/Ansible en 6 niveaux progressifs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
